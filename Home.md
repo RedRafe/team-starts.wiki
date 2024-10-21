@@ -52,8 +52,8 @@ This page provides a guide of in-game commands for administrators to manage play
 
 ### 5. `/switch-team <id> <player_name>`
 
-> @ <id> number, can be 0 ("Player" force) or the respective team number
-> @ <player_name> string
+> @ param <id> number, can be 0 ("Player" force) or the respective team number
+> @ param <player_name> string
 
 - **Description:** Assigns a player to a specified team number.
 - **Usage:** This command allows administrators to assign a specified player to a team based on its ID. To assign a player to the global Player force, use `0` as the ID. This command is for **ADMIN** users only.
