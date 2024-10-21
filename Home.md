@@ -1,7 +1,7 @@
 
 # Commands Wiki
 
-Welcome to the documentation for the Factorio Team Management Mod! This mod provides in-game commands for administrators to manage player teams efficiently. Below you will find a list of available commands, their usage, and a brief description of each.
+This page provides a guide of in-game commands for administrators to manage player teams efficiently. Below you will find a list of available commands, their usage, and a brief description of each.
 
 ## In-Game Commands
 
@@ -65,7 +65,3 @@ Welcome to the documentation for the Factorio Team Management Mod! This mod prov
 ## Important Notes
 - All commands are restricted to ADMIN users only. Ensure you have the appropriate permissions before attempting to execute these commands.
 - Ensure that player names and team IDs are accurately provided to avoid errors during command execution. 
-
-## Conclusion
-
-The Factorio Team Management Mod provides essential tools for managing teams in-game. Administrators can use the commands listed above to efficiently control player team assignments and restrictions. Enjoy your gameplay, and happy managing!
