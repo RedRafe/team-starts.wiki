@@ -5,6 +5,23 @@ This page provides a guide of in-game commands for administrators to manage play
 
 ## In-Game Commands
 
+# Commands Wiki
+
+This guide provides compact information on in-game commands for administrators to manage player teams efficiently.
+
+| Command                            | Parameters                              | Description                                   | Example                         |
+|------------------------------------|-----------------------------------------|-----------------------------------------------|----------------------------------|
+| `/chain <player_name>`            | `player_name::string`                  | Restricts a player from changing teams.      | `/chain Player1`                |
+| `/unchain <player_name>`          | `player_name::string`                  | Allows a player to change teams freely.      | `/unchain Player1`              |
+| `/remove <player_name>`           | `player_name::string`                  | Removes a player from their current team.    | `/remove Player1`               |
+| `/rename <id> <name>`             | `id::number` ( > 0 )<br>`name::string`| Renames a specified team.                     | `/rename 1 NewTeamName`         |
+| `/switch-team <id> <player_name>` | `id::number` (0 for "Player" force)<br>`player_name::string` | Assigns a player to a specified team.        | `/switch-team 2 Player1`        |
+| `/set-team-status <value>`        | `value::boolean` (true/false)         | Sets a team to open or closed for recruitment.| `/set-team-status 2 true`       |
+
+## Important Notes
+- All commands are restricted to **ADMIN** users only.
+- Make sure to provide accurate player names and team IDs to avoid errors.
+
 ### 1. `/chain <player_name>`
 
 > @ player_name::string
