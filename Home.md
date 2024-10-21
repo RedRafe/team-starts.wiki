@@ -5,8 +5,6 @@ This page provides a guide of in-game commands for administrators to manage play
 
 ## In-Game Commands
 
-# Commands Wiki
-
 This guide provides compact information on in-game commands for administrators to manage player teams efficiently.
 
 | Command                            | Parameters                              | Description                                   | Example                         |
