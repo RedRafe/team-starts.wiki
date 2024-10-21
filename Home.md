@@ -1,11 +1,13 @@
 
-# Factorio Team Starts - Commands Wiki
+# Commands Wiki
 
 Welcome to the documentation for the Factorio Team Management Mod! This mod provides in-game commands for administrators to manage player teams efficiently. Below you will find a list of available commands, their usage, and a brief description of each.
 
 ## In-Game Commands
 
 ### 1. `/chain <player_name>`
+
+> @ <player_name> string
 
 - **Description:** Restricts a player from changing teams freely.
 - **Usage:** This command is for **ADMIN** users only. When executed, the specified player will be unable to change their team until they are unchained.
@@ -16,6 +18,8 @@ Welcome to the documentation for the Factorio Team Management Mod! This mod prov
 
 ### 2. `/unchain <player_name>`
 
+> @ <player_name> string
+
 - **Description:** Allows a player to change teams freely again.
 - **Usage:** This command is also for **ADMIN** users only. It removes the restrictions previously set with the `/chain` command.
 - **Example:** 
@@ -24,6 +28,8 @@ Welcome to the documentation for the Factorio Team Management Mod! This mod prov
   ```
 
 ### 3. `/remove <player_name>`
+
+> @ <player_name> string
 
 - **Description:** Removes a player from their current team and restricts them to the "Player" force.
 - **Usage:** This command will instantly remove the specified player from any team they belong to. They will only be able to play as part of the default "Player" force afterward. This command is restricted to **ADMIN** use.
@@ -34,6 +40,9 @@ Welcome to the documentation for the Factorio Team Management Mod! This mod prov
 
 ### 4. `/rename <id> <name>`
 
+> @ <id> number, must be greater than 0
+> @ <name> string
+
 - **Description:** Changes the name of a specified team.
 - **Usage:** By using this command, administrators can easily rename teams. The `<id>` corresponds to the team you wish to rename, and `<name>` is the new name you want to assign. This command is for **ADMIN** users only.
 - **Example:**
@@ -42,6 +51,9 @@ Welcome to the documentation for the Factorio Team Management Mod! This mod prov
   ```
 
 ### 5. `/switch-team <id> <player_name>`
+
+> @ <id> number, can be 0 ("Player" force) or the respective team number
+> @ <player_name> string
 
 - **Description:** Assigns a player to a specified team number.
 - **Usage:** This command allows administrators to assign a specified player to a team based on its ID. To assign a player to the global Player force, use `0` as the ID. This command is for **ADMIN** users only.
