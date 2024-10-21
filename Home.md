@@ -62,6 +62,17 @@ This page provides a guide of in-game commands for administrators to manage play
   /switch-team 2 Player1
   ```
 
+### 6. `/set-team-status <value>`
+
+> @ value::boolean, true for open, false for closed
+
+- **Description:** Sets a team to open/closed for more recluitment.
+- **Usage:** This command allows administrators to set a team to be open/closed for recruitment. This command is for **ADMIN** users only.
+- **Example:**
+  ```
+  /set-team-status 2 true
+  ```
+
 ## Important Notes
 - All commands are restricted to ADMIN users only. Ensure you have the appropriate permissions before attempting to execute these commands.
 - Ensure that player names and team IDs are accurately provided to avoid errors during command execution. 
