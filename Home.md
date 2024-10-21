@@ -16,9 +16,11 @@ This guide provides compact information on in-game commands for administrators t
 | `/switch-team <id> <player_name>` | `id::number` (0 for "Player" force)<br>`player_name::string` | Assigns a player to a specified team.        | `/switch-team 2 Player1`        |
 | `/set-team-status <value>`        | `value::boolean` (true/false)         | Sets a team to open or closed for recruitment.| `/set-team-status 2 true`       |
 
-## Important Notes
+**Important Notes**
 - All commands are restricted to **ADMIN** users only.
 - Make sure to provide accurate player names and team IDs to avoid errors.
+
+## Detailed breakdown
 
 ### 1. `/chain <player_name>`
 
@@ -87,7 +89,3 @@ This guide provides compact information on in-game commands for administrators t
   ```
   /set-team-status 2 true
   ```
-
-## Important Notes
-- All commands are restricted to ADMIN users only. Ensure you have the appropriate permissions before attempting to execute these commands.
-- Ensure that player names and team IDs are accurately provided to avoid errors during command execution. 
