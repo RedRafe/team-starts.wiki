@@ -15,6 +15,7 @@ This guide provides compact information on in-game commands for administrators t
 | `/rename <id> <name>`             | `id::number` ( > 0 )<br>`name::string`| Renames a specified team.                     | `/rename 1 NewTeamName`         |
 | `/switch-team <id> <player_name>` | `id::number` (0 for "Player" force)<br>`player_name::string` | Assigns a player to a specified team.        | `/switch-team 2 Player1`        |
 | `/set-team-status <value>`        | `value::boolean` (true/false)         | Sets a team to open or closed for recruitment.| `/set-team-status 2 true`       |
+| `/teleport-to <planet_name> <player_name?>`        | `player_name::string, player_name::string (optional)` | Teleports a player to a given surface, if it exists. If no player is given, the calling player will be used instead | `/teleport-to naedris Player1`       |
 
 **Important Notes**
 - All commands are restricted to **ADMIN** users only.
